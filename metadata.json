@@ -1,0 +1,6 @@
+{
+  "name": "Max — Character Reference Sheet",
+  "description": "Flat 2D Roblox-inspired cartoon avatar reference sheet for Max, featuring a 9:16 vertical model sheet, interactive vector turnaround rig, canonical color palette, and studio PNG/SVG exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
